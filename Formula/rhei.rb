@@ -1,19 +1,19 @@
 # Homebrew formula for Rhei (`brew install rhei-team/tap/rhei`).
-# Installs prebuilt native `rhei` and `rheid` binaries from https://rhei.team/releases/.
+# Installs prebuilt native `rhei` and `rheid` binaries from https://downloads.rhei.team/releases/.
 class Rhei < Formula
   desc "Local-first context and Dream engine for coding agents"
   homepage "https://rhei.team"
-  version "0.2.9"
+  version "0.3.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://rhei.team/releases/v#{version}/rhei-aarch64-apple-darwin.tar.gz"
-      sha256 "586f9e67448977341c41d0103f39233544594e827280d1d658cad4504af719f4"
+      url "https://downloads.rhei.team/releases/v#{version}/rhei-aarch64-apple-darwin.tar.gz"
+      sha256 "6c0ad3fdb636081321320e6b4f2c2222387316bca5142bd096bb6a2f3ebcb53a"
     end
     on_intel do
-      url "https://rhei.team/releases/v#{version}/rhei-x86_64-apple-darwin.tar.gz"
-      sha256 "49cd9393488a69609e2162cac25d8bf06e2462bcbbbe4a26c3803d60789997fa"
+      url "https://downloads.rhei.team/releases/v#{version}/rhei-x86_64-apple-darwin.tar.gz"
+      sha256 "294145c7b599c20a172f6761054caf22ca36655398c3cec794a05696947e5463"
     end
   end
 
