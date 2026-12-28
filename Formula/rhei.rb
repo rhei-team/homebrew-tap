@@ -3,17 +3,17 @@
 class Rhei < Formula
   desc "Local-first context and Dream engine for coding agents"
   homepage "https://rhei.team"
-  version "0.4.6"
+  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
       url "https://downloads.rhei.team/releases/v#{version}/rhei-aarch64-apple-darwin.tar.gz"
-      sha256 "5c040dca3776156daa6edf595217fd778e8bfd0ee4facb4dab08ade4426551d4"
+      sha256 "848c84a68eec5ba55911b2a4c2714495728e719523975d5598f702d2d60c9517"
     end
     on_intel do
       url "https://downloads.rhei.team/releases/v#{version}/rhei-x86_64-apple-darwin.tar.gz"
-      sha256 "a064958af6db189b55009c1b286d2fb052869dff6c678b9021d3b39fb0a1377e"
+      sha256 "526d61639f2e3426dded72b52c1f315bc9405dcfc56ed81ef244d8002c55844f"
     end
   end
 
